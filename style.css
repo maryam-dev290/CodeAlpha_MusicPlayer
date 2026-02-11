@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #111642, #6b1f4b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.player {
+  width: 380px;
+  height: 580px;
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.4);
+}
+
+.song-info h2 {
+  margin: 5px 0;
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+#progress {
+  flex: 1;
+}
+
+.controls button {
+  background: white;
+  border: none;
+  height: 50px;
+  width: 50px;
+  padding: 12px 12px 12px 12px;
+  margin: 8px;
+  font-size: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.controls button:hover {
+  transform: scale(1.1);
+}
+
+.volume {
+  margin: 15px 0;
+}
+
+.playlist {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.playlist ul {
+  list-style: none;
+  padding: 0;
+}
+
+.playlist li {
+  padding: 10px;
+  margin: 6px 0;
+  background: rgba(255,255,255,0.2);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.playlist li:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+.active-song {
+  background: rgb(201, 57, 168) !important;
+  color: rgb(88, 77, 191);
+}
